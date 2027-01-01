@@ -76,6 +76,10 @@ The Power BI dashboard file is available in this repository:
 
 Open it using Power BI Desktop.
 
+## Power BI Dashboard
+
+![Customer Behavior Dashboard](powerbi/customer_behavior.png)
+
 ## Key Learning Outcomes
 
 - Practical data cleaning and preprocessing with Python.
